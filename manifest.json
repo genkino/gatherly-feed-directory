@@ -1,11 +1,11 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "20261122225352",
-  "feedCount": 2283,
-  "contentHash": "48e0d86b321545e2a56c5226d353a9bd95f8142bef6ff6b182b99dbb31affec6",
+  "generatedAt": "20261129172639",
+  "feedCount": 2277,
+  "contentHash": "9bbdbd141d36ce1ac03d8c9282d16ee030b0e0127b4a859f09c857189fdd2d7e",
   "bundle": {
     "path": "feed-directory.json",
-    "bytes": 958732,
-    "sha256": "704ccfde12aaeb0bd420b794331fd69fe4658c85a1925f6cfbd3e0cf2ef75007"
+    "bytes": 953777,
+    "sha256": "78d9aafef8441b19c02acbf778b358251692e9179b794b66e6c53d6747a894be"
   }
 }
