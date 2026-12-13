@@ -65,10 +65,7 @@ URL만 입력하면 자동으로 피드를 찾아 구독합니다. 복잡한 설
 
 ## 📜 License
 
-- **데이터(피드 목록)**: [CC0 1.0 Universal](LICENSE) (퍼블릭 도메인 헌정) — 자유롭게 사용 가능.
-- 단, 각 피드가 제공하는 **콘텐츠의 저작권은 원저작자에게 있습니다.** 이 저장소는 공개된
-  RSS/Atom 피드 URL과 그 메타데이터의 모음만 제공합니다.
+게더리가 직접 작성한 부분과 CC0로 확인된 자료에만 [CC0](LICENSE)를 적용합니다. 다른 수집원의 자료에는 각각의 조건이 적용됩니다.
 
-> **Data (the feed list)** is released under [CC0 1.0](LICENSE). Copyright of the content
-> served by each feed remains with its original authors. This repository only aggregates
-> publicly available RSS/Atom feed URLs and their metadata.
+CC0 applies only to Gatherly's own contributions and material identified as CC0. See [third-party notices](THIRD-PARTY-NOTICES.md) and [source attribution](source-attribution.json) for other terms. Feed publishers retain their rights to the original content.
+
